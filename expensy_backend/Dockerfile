@@ -1,4 +1,4 @@
-# Stage 1: Build TypeScript
+# Stage 1: Build TypeScript Dist
 FROM node:22-alpine AS builder
 WORKDIR /app
 
